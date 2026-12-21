@@ -19,6 +19,6 @@ metadata:
     - go
 spec:
   lifecycle: production
-  type: service
+  type: library
   owner: storage-warriors
   system: observation-stores
